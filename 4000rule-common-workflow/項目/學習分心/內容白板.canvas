@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"node1","type":"file","file":"項目/學習分心/輸出卡片/01-讀書分心/01-讀書分心不是意志力問題.md","x":100,"y":100,"width":800,"height":600,"color":"2"},
+		{"id":"node2","type":"file","file":"項目/學習分心/輸出卡片/01-讀書分心/02-10分鐘容器與遊戲獎勵.md","x":100,"y":900,"width":800,"height":600,"color":"2"}
+	],
+	"edges":[
+		{"id":"edge1","fromNode":"node1","fromSide":"bottom","toNode":"node2","toSide":"top","label":"「知道了是多愛值問題，那要怎麼讓多愛值停止下降？」"}
+	]
+}
